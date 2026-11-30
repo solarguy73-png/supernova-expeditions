@@ -23,6 +23,23 @@
   to = "/calendar/#request"
   status = 301
 [[redirects]]
+  from = "/7-day-bike-itinerary"
+  to = "/mountain-bike-expeditions/#itinerary"
+  status = 301
+[[redirects]]
+  from = "/food-questionnaire"
+  to = "/contact/"
+  status = 301
+[[redirects]]
+  from = "/blank-1"
+  to = "/"
+  status = 301
+# Old GoDaddy sitemap still registered in Search Console
+[[redirects]]
+  from = "/sitemap.website.xml"
+  to = "/sitemap.xml"
+  status = 301
+[[redirects]]
   from = "/m/*"
   to = "/"
   status = 301
