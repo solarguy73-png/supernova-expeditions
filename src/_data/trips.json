@@ -7,7 +7,7 @@
     { "title": "Ride the Salish Sea: Bike Expedition", "type": "bike", "start": "2027-07-16", "end": "2027-07-20", "status": "open", "spots": "Rooms available", "price": "" },
     { "title": "Ride the Salish Sea: Bike Expedition", "type": "bike", "start": "2027-07-30", "end": "2027-08-03", "status": "open", "spots": "Rooms available", "price": "" },
     { "title": "Private Charter", "type": "private", "start": "2027-08-04", "end": "2027-08-22", "status": "booked", "spots": "Whole boat", "price": "" },
-    { "title": "Ride the Salish Sea: Bike Expedition", "type": "bike", "start": "2027-08-27", "end": "2027-08-31", "status": "open", "spots": "Rooms available", "price": "" },
+    { "title": "Private Charter Trip", "type": "private", "start": "2027-08-28", "end": "2027-09-05", "status": "booked", "spots": "Whole boat", "price": "" },
     { "title": "Ride the Salish Sea: Bike Expedition", "type": "bike", "start": "2027-09-10", "end": "2027-09-14", "status": "open", "spots": "Rooms available", "price": "" },
     { "title": "Ride the Salish Sea: Bike Expedition", "type": "bike", "start": "2027-09-24", "end": "2027-09-28", "status": "open", "spots": "Rooms available", "price": "" }
   ]
